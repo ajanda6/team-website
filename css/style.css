@@ -11,7 +11,6 @@ body {
 header {
     text-align: center;
     background-color: #ffffff;
-    padding-top: 20px;
 }
 
 header h1 {
@@ -19,6 +18,32 @@ header h1 {
     color: #244b36;
 }
 
+/* Header banner */
+.header-banner {
+    height: 160px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Page-specific banner images */
+.banner-destinations {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("../images/vancouver_city.jpg");
+    color: white;
+}
+
+.banner-destinations h1 {
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Navigation */
 .navbar {
     display: flex;
     justify-content: space-evenly;
@@ -73,6 +98,63 @@ header h1 {
     font-size: 20px;
 }
 
+/* Page content area */
+.page-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.page-content h2 {
+    color: #244b36;
+    text-align: center;
+}
+
+/* Destination*/
+.destination-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.destination-card {
+    flex: 0 1 calc((100% - 48px) / 3);
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-text {
+    padding: 16px;
+}
+
+.card-text h3 {
+    margin: 0 0 8px;
+    color: #244b36;
+}
+
+.card-text p {
+    margin: 0;
+    line-height: 1.5;
+    color: #444444;
+}
+
+/* Tablet formmating*/
+@media (max-width: 900px) {
+    .destination-card {
+        flex-basis: calc((100% - 24px) / 2);
+    }
+}
+
+/* Phone formatting */
 @media (max-width: 600px) {
     .home-destinations {
         flex-direction: column;
@@ -81,5 +163,27 @@ header h1 {
     .home-vancouver,
     .home-whistler {
         min-height: 350px;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar a {
+        padding: 14px;
+        border-top: 1px solid #3e7053;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .header-banner {
+        height: 220px;
+        padding: 0 15px;
+    }
+
+    .destination-card {
+        flex-basis: 100%;
     }
 }
