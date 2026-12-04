@@ -141,10 +141,68 @@ header h1 {
     color: #244b36;
 }
 
+/* Heading links look like plain headings */
+.card-text h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
 .card-text p {
     margin: 0;
     line-height: 1.5;
     color: #444444;
+}
+
+/* Footer / contact section */
+.site-footer {
+    background-color: #244b36;
+    color: white;
+    padding: 20px 20px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.site-footer h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer-column {
+    flex: 1;
+}
+
+.footer-column h3 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    color: #cfe3d6;
+}
+
+.footer-column p {
+    line-height: 1.5;
+    margin: 0;
+}
+
+.site-footer a {
+    color: white;
+}
+
+.site-footer a:hover {
+    color: #cfe3d6;
+}
+
+.footer-bottom {
+    margin: 15px 0 0;
+    padding-top: 8px;
+    border-top: 1px solid #3e7053;
+    font-size: 12px;
 }
 
 /* Tablet formmating*/
@@ -185,5 +243,10 @@ header h1 {
 
     .destination-card {
         flex-basis: 100%;
+    }
+
+    .footer-columns {
+        flex-direction: column;
+        gap: 20px;
     }
 }
