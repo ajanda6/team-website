@@ -323,3 +323,270 @@ details p {
         gap: 20px;
     }
 }
+
+.page-wrap {
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+.DayOne, .DayTwo, .DayThree {
+    width: 90%;
+    max-width: 650px;
+}
+.Itinerary {
+    background-image: url("../images/vansky.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.OpeningTitle {
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #244b36;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.DayOne {
+    display: flex;
+    position: relative;
+    max-width: 650px;
+    background-color: antiquewhite;
+    margin-top: 30px;
+    margin-left: 20px;
+    align-items: center;
+    flex-direction: column;
+    border: 6.3px solid black;
+    border-radius: 2%;
+    border-style: groove;
+    height: auto;
+    text-align: left;
+}
+
+.DayOne p {
+    text-align: left;
+    padding-right: 20px;
+    padding-left: 20px;
+    font-size: smaller;
+}
+
+.DayOne li {
+    text-align: left;
+    font-size: smaller;
+    padding-right: 20px;
+    margin-bottom: 20px;
+    
+}
+
+.DayTwo {
+    display: flex;
+    position: relative;
+    background-color: antiquewhite;
+    margin-left: auto;
+    margin-top: 70px;
+    margin-right: 20px;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 2%;
+    border: 6.3px solid black;
+    border-style: groove;
+    max-width: 650px;
+    height: auto;
+    text-align: left;
+}
+
+.DayTwo p {
+    text-align: left;
+    padding-right: 20px;
+    padding-left: 20px;
+    font-size: smaller;
+}
+
+.DayTwo li {
+    text-align: left;
+    font-size: smaller;
+    padding-right: 20px;
+    margin-bottom: 20px;
+}
+
+.DayThree {
+    display: flex;
+    position: relative;
+    background-color: antiquewhite;
+    margin-top: 70px;
+    margin-right: auto;
+    margin-left: 20px;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 2%;
+    border: 6.3px solid black;
+    border-style: groove;
+    max-width: 650px;
+    height: auto;
+    text-align: left;
+}
+
+.DayThree p {
+    text-align: left;
+    padding-right: 20px;
+    padding-left: 20px;
+    font-size: smaller;
+}
+
+.DayThree li {
+    text-align: left;
+    font-size: smaller;
+    padding-right: 20px;
+    margin-bottom: 20px;
+}
+
+.WhistlerVillage {
+    display: flex;
+    position: relative;
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: 45px;
+    flex-direction: column;
+    max-width: 650px;
+    border: 1.3px solid black;
+    width: 35%;
+    height: 228px;
+    margin-top: -477px;
+    margin-right: 80px;
+}
+
+.BlackcombSki {
+    display: flex;
+    position: relative;
+    margin-left: auto;
+    flex-direction: column;
+    max-width: 650px;
+    border: 1.3px solid black;
+    width: 35%;
+    height: 228px;
+    margin-top: 17px;
+    margin-right: 80px;
+}
+
+.Pies {
+    display: flex;
+    position: relative;
+    margin-right: auto;
+    margin-left: 75px;
+    flex-direction: column;
+    max-width: 650px;
+    height: auto;
+    border: 1.3px solid black;
+    width: 35%;
+    height: 228px;
+    margin-top: -492px;
+}
+
+.Alta {
+    display: flex;
+    position: relative;
+    margin-right: auto;
+    margin-left: 75px;
+    flex-direction: column;
+    max-width: 650px;
+    height: auto;
+    border: 1.3px solid black;
+    width: 35%;
+    height: 228px;
+    margin-top: 32px;
+}
+
+.David {
+    display: flex;
+    position: relative;
+    margin-left: auto;
+    flex-direction: column;
+    max-width: 650px;
+    border: 1.3px solid black;
+    width: 35%;
+    height: 205px;
+    margin-top: -427px;
+    margin-right: 80px;
+}
+
+.GrandProd {
+    display: flex;
+    position: relative;
+    margin-left: auto;
+    flex-direction: column;
+    max-width: 650px;
+    border: 1.3px solid black;
+    width: 35%;
+    height: 205px;
+    margin-top: 17px;
+    margin-right: 80px;
+}
+
+.group1 {
+    display: flex;
+    justify-content: center;
+}
+
+.BlackCombHist h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.BlackCombHist {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border: 1.3px solid black;
+    border-radius: 0.45%;
+    background-color: rgb(211, 211, 211);
+    margin: 70px;
+    max-width: 880px;
+    width: 90%;
+    height: 450px;
+}
+
+.BCText {
+    display: flex;
+    align-items: flex-start;
+    padding-right: 80px;
+    padding-left: 30px;
+    margin-left: 10px;
+    flex-wrap: wrap;
+    max-width: 530px;
+    width: 60%;
+    margin-top: 67px;
+    height: auto;
+}
+
+.Mine {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    border: 4.4px groove black;
+    max-height: 350px;
+    max-width: 350px;
+    height: 95%;
+    width: 258px;
+    margin-left: 565px;
+    margin-top: -250px;
+
+}
+
+.FYI {
+    display: flex;
+    flex-direction: column;
+    margin-top: -45px;
+}
+
+.FooterBar {
+    background-color: #244b36;
+    color: #ffffff;
+    text-align: left;
+    padding: 4px;
+    margin-top: 20px;
+    font-size: 14px;
+}
