@@ -590,3 +590,53 @@ details p {
     margin-top: 20px;
     font-size: 14px;
 }
+
+@media (max-width: 950px) {
+
+    .DayOne, .DayTwo, .DayThree {
+        width: 92%;
+        max-width: 650px;
+        margin: 25px auto;
+    }
+
+
+    .WhistlerVillage,
+    .BlackcombSki,
+    .Pies,
+    .Alta,
+    .David,
+    .GrandProd {
+        width: 92%;
+        max-width: 500px;
+        height: auto;
+        margin: 15px auto;
+    }
+
+
+    .BlackCombHist {
+        width: 92%;
+        height: auto;
+        margin: 30px auto;
+        padding-bottom: 25px;
+    }
+
+
+    .BCText {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 20px;
+        margin: 15px 0;
+    }
+
+ 
+    .Mine {
+        width: 85%;
+        max-width: 300px;
+        height: auto;
+        margin: 15px auto 0 auto;
+    }
+
+    .Itinerary {
+        background-attachment: scroll;
+    }
+}
